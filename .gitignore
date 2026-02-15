@@ -1,0 +1,4 @@
+
+# Ignore rendered videos
+*.mp4
+*.mov
